@@ -1,6 +1,6 @@
 # Breakfast-box numerical replay
 
-Companion to Wenbo Zhan's manuscript *From Composition Scores to System Alarms Under Synthetic Capture Shifts in Logical Anomaly Detection*.
+Companion to the manuscript by Wenbo Zhan and Haitao Meng, *From Composition Scores to System Alarms Under Synthetic Capture Shifts in Logical Anomaly Detection*.
 
 This package reproduces the breakfast-box comparison in main-text Table 3 and the alarm counts in Table S6 of Online Resource 1. The calculation starts from archived composition, appearance and regional scores for 62 clean validation normals and 275 test specimens. The inputs contain numerical arrays, dataset sample identifiers and paired resampling indices. RGB images, masks and model weights are absent.
 
