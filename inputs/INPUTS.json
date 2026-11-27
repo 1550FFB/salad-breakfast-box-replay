@@ -1,0 +1,51 @@
+{
+  "package_file_sha256": {
+    "draws.npz": "8cb1ebf3efc42562c64c9b497bb7a3959016f8438f101ca96c08c4b0b54002b1",
+    "test_features.npz": "639a9dc6346a40e3dbc362a9038a21f2bf1b2d97ff3a09d1a7a092280634fe36",
+    "validation_calibration.npz": "336e13f37b90005ed2f8b15b66c2f9cca63e881bac9a5d21aacd64d3975ead3a",
+    "validation_features.npz": "acea0846ab9d4efafb5eb36e2e9d898f193b8b93fc93ee785e02777c25a1b12c"
+  },
+  "source_sha256": {
+    "validation_features.npz": "acea0846ab9d4efafb5eb36e2e9d898f193b8b93fc93ee785e02777c25a1b12c",
+    "test_features.npz": "639a9dc6346a40e3dbc362a9038a21f2bf1b2d97ff3a09d1a7a092280634fe36",
+    "validation_calibration.npz": "336e13f37b90005ed2f8b15b66c2f9cca63e881bac9a5d21aacd64d3975ead3a",
+    "DRAWS.npz": "6f5af05844da3f4984127f27fd7082deb291307e749305419fa7148035a8b499"
+  },
+  "draws_export": {
+    "ids": {
+      "source_key": "breakfast_box_ids",
+      "shape": [
+        275
+      ],
+      "dtype": "<U47",
+      "elementwise_equal": true
+    },
+    "half": {
+      "source_key": "breakfast_box_half",
+      "shape": [
+        100,
+        275
+      ],
+      "dtype": "bool",
+      "elementwise_equal": true
+    },
+    "bootstrap_logical_anomalies": {
+      "source_key": "breakfast_box_logical_anomalies_logical_anomalies",
+      "shape": [
+        2000,
+        83
+      ],
+      "dtype": "uint16",
+      "elementwise_equal": true
+    },
+    "bootstrap_good": {
+      "source_key": "breakfast_box_logical_anomalies_good",
+      "shape": [
+        2000,
+        102
+      ],
+      "dtype": "uint16",
+      "elementwise_equal": true
+    }
+  }
+}
